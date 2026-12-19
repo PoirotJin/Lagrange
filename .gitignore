@@ -1,0 +1,41 @@
+# Python / caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+
+# OS / IDE / simulator temp
+.DS_Store
+MUJOCO_LOG.TXT
+
+# Experiment runs, checkpoints, media, exported models
+runs/
+outputs/
+checkpoints/
+logs/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.ts
+*.mp4
+*.avi
+*.mov
+*.mcap
+
+# LaTeX build intermediates (keep .tex, .bib, .cls, .pdf, figures/)
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
